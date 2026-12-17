@@ -28,6 +28,7 @@ import {
   X,
 } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
+import { BrandLogo } from "./BrandLogo";
 
 interface NavItem {
   to: string;
@@ -109,9 +110,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
         {/* Brand Header */}
         <div className="flex h-16 items-center justify-between border-b border-[#E8EAF2] px-4">
           <div className="flex items-center gap-2.5 overflow-hidden">
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#635BFF] via-[#8B5CF6] to-[#0EA5A4] text-xs font-extrabold text-white shadow-sm">
-              JP
-            </div>
+            <BrandLogo size="md" />
             {!sidebarCollapsed && (
               <div className="truncate">
                 <p className="text-sm font-bold tracking-tight text-[#172033]">JobReady Pro</p>
@@ -254,6 +253,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               <Menu className="h-5 w-5" />
             </button>
             <div className="flex items-center gap-2">
+              <BrandLogo size="sm" className="lg:hidden" />
               <span className="text-sm font-bold text-[#172033] lg:hidden">JobReady Pro</span>
               <span className="hidden text-sm font-semibold text-[#172033] lg:inline">
                 {currentNav.label}
@@ -367,9 +367,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           <div className="relative z-10 flex w-72 max-w-[85vw] flex-col bg-white text-[#172033] shadow-elevated">
             <div className="flex h-14 items-center justify-between border-b border-[#E8EAF2] px-4">
               <div className="flex items-center gap-2">
-                <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-[#635BFF] to-[#0EA5A4] text-[11px] font-bold text-white">
-                  JP
-                </span>
+                <BrandLogo size="sm" />
                 <span className="text-sm font-bold">JobReady Pro</span>
               </div>
               <button

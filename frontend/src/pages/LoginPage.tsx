@@ -15,6 +15,7 @@ import {
   User,
   Users,
 } from "lucide-react";
+import { BrandLogo } from "../components/BrandLogo";
 import { ErrorBanner } from "../components/CommonUI";
 import { useAuth } from "../context/AuthContext";
 
@@ -95,9 +96,7 @@ export const LoginPage: React.FC = () => {
       <header className="sticky top-0 z-20 border-b border-[#E8EAF2] bg-white/85 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-8">
           <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#635BFF] via-[#8B5CF6] to-[#0EA5A4] text-xs font-extrabold text-white shadow-sm">
-              JP
-            </div>
+            <BrandLogo size="md" />
             <div className="flex items-center gap-2">
               <span className="text-base font-extrabold tracking-tight text-[#172033]">JobReady Pro</span>
               <span className="hidden rounded-full bg-[#E9F9F4] px-2.5 py-0.5 text-[11px] font-semibold text-[#0EA5A4] sm:inline-block">
