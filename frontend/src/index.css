@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  body {
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f7f8fc;
+    color: #172033;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #635bff;
+    outline-offset: 2px;
+  }
+}
+
+/* Soft luminous SaaS ambient canvas for light theme */
+.hero-light-backdrop {
+  background-color: #f7f8fc;
+  background-image:
+    radial-gradient(ellipse 75% 48% at 10% -8%, rgba(240, 238, 255, 0.95), transparent 65%),
+    radial-gradient(ellipse 65% 45% at 92% 4%, rgba(233, 249, 244, 0.9), transparent 60%),
+    radial-gradient(ellipse 55% 40% at 50% 100%, rgba(238, 245, 255, 0.85), transparent 65%);
+}
+
+/* Elegant restrained card & page transitions (150-220ms) */
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes dropdownEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-page-enter {
+  animation: pageEnter 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-dropdown-enter {
+  animation: dropdownEnter 160ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Gradient border card helper */
+.gradient-border-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e8eaf2;
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.gradient-border-card:hover {
+  border-color: rgba(99, 91, 255, 0.35);
+  box-shadow: 0 14px 32px -12px rgba(99, 91, 255, 0.16), 0 4px 12px -4px rgba(23, 32, 51, 0.05);
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-page-enter,
+  .animate-dropdown-enter,
+  .animate-pulse,
+  .animate-spin {
+    animation: none !important;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Clean light scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d5d9e8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3bf;
+}
