@@ -188,7 +188,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                       to={item.to}
                       title={sidebarCollapsed ? item.label : undefined}
                       className={({ isActive }) =>
-                        `group relative flex items-center gap-2.5 rounded-xl px-3 py-2 text-[13px] font-medium transition-all duration-150 ${
+                        `group relative flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-medium transition-all duration-150 ${
                           sidebarCollapsed ? "justify-center px-2" : ""
                         } ${
                           isActive

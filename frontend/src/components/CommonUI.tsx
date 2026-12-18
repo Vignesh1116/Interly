@@ -55,7 +55,7 @@ export const SectionHeader: React.FC<{
           </span>
         )}
       </div>
-      {subtitle && <p className="mt-1 text-sm leading-relaxed text-[#64748B]">{subtitle}</p>}
+      {subtitle && <p className="mt-1 text-sm leading-relaxed text-[#64748B] sm:text-base">{subtitle}</p>}
     </div>
     {right && <div className="flex shrink-0 flex-wrap items-center gap-2">{right}</div>}
   </div>
@@ -65,7 +65,7 @@ export const TanglishBox: React.FC<{
   title?: string;
   text: string;
 }> = ({ title = "Tanglish Guide", text }) => (
-  <div className="rounded-xl border border-amber-200/90 bg-[#FFF8EB] px-4 py-3 text-sm text-[#5C3D0E]">
+  <div className="rounded-xl border border-amber-200/90 bg-[#FFF8EB] px-4 py-3.5 text-sm text-[#5C3D0E] sm:text-[0.98rem]">
     <div className="mb-1 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-amber-700">
       <Info className="h-3.5 w-3.5 shrink-0" />
       <span>{title}</span>
@@ -152,8 +152,8 @@ export const EmptyState: React.FC<{
     <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#F0EEFF] text-[#635BFF]">
       <Sparkles className="h-5 w-5" />
     </div>
-    <h3 className="mt-3 text-sm font-semibold text-[#172033]">{title}</h3>
-    <p className="mt-1 max-w-md text-xs leading-relaxed text-[#64748B]">{description}</p>
+    <h3 className="mt-3 text-base font-semibold text-[#172033]">{title}</h3>
+    <p className="mt-1 max-w-md text-sm leading-relaxed text-[#64748B]">{description}</p>
     {action && <div className="mt-4">{action}</div>}
   </div>
 );

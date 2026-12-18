@@ -44,6 +44,12 @@ export default {
         sans: ["Inter", "system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "sans-serif"],
         display: ["Inter", "system-ui", "-apple-system", "sans-serif"],
       },
+      fontSize: {
+        xs: ["0.84rem", { lineHeight: "1.5" }],
+        sm: ["0.95rem", { lineHeight: "1.6" }],
+        base: ["1.06rem", { lineHeight: "1.65" }],
+        lg: ["1.18rem", { lineHeight: "1.55" }],
+      },
       boxShadow: {
         soft: "0 2px 12px -2px rgba(23, 32, 51, 0.05), 0 1px 3px -1px rgba(23, 32, 51, 0.03)",
         elevated: "0 16px 36px -12px rgba(99, 91, 255, 0.14), 0 6px 16px -4px rgba(23, 32, 51, 0.06)",
